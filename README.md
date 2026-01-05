@@ -1,2 +1,2 @@
-# COVID-19
+Tourism
 In these technologies used are HTML, CSS, Bootstrap.
